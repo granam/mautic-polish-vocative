@@ -6,7 +6,9 @@ Converts a first name in an email or in Dynamic Web Content to its Polish vocati
 
 | Plugin | Mautic        | PHP     | Install       |
 |--------|---------------|---------|---------------|
-| 1.0.x  | 5.2, 6.0, 7.x | 8.2–8.5 | Composer, zip |
+| 5.0.x  | 5.2, 6.0, 7.x | 8.2–8.5 | Composer, zip |
+
+The major version is the oldest Mautic it supports, the same in every vocative plugin. So there are no versions 1 to 4.
 
 # Usage
 Insert this shortcode around *some name* into an email template in your Mautic:
@@ -50,13 +52,14 @@ the default language
 - if you have no plugin for the language, the name is left as it is
 
 [Czech vocative](https://github.com/granam/mautic-czech-vocative) 5.0 and older takes every `vocative` for itself, so do not
-use it together with this plugin. Composer does not let you, but with a zip you have to watch it yourself.
+use it together with this plugin, even though the major version is the same. Composer does not let you, but with a zip you
+have to watch it yourself.
 
 # Install
 The plugin contains the libraries it uses, nothing else is needed.
 
 1. Add the plugin to your Mautic:
-    - if you installed Mautic by Composer, run `composer require granam/mautic-polish-vocative-bundle:^1.0` in its directory
+    - if you installed Mautic by Composer, run `composer require granam/mautic-polish-vocative-bundle:^5.0` in its directory
     - otherwise download `GranamPolishVocativeBundle-<version>.zip` from
     [releases](https://github.com/granam/mautic-polish-vocative/releases) and unzip it into the `plugins` directory of
     your Mautic, so you get for example `/var/www/mautic/plugins/GranamPolishVocativeBundle`
