@@ -136,6 +136,7 @@ class PolishLanguageTest extends TestCase
             // not for the rules of Polish
             ['Анна', 'Анна'],
             ['Олександр', 'Олександр'],
+            ['𝐀𝐧𝐧𝐚', '𝐀𝐧𝐧𝐚'],
             ['McKenna', 'McKenna'],
             ['JoAnna', 'JoAnna'],
             ['DeShawn', 'DeShawn'],
@@ -176,6 +177,8 @@ class PolishLanguageTest extends TestCase
             ['Marek (Марек)', Gender::Male],
             ['Dr Anna', Gender::Female],
             ['Pani', Gender::Female],
+            ['Pani Haʻaheo', Gender::Female],
+            ['𝐀𝐧𝐧𝐚', null],
         ];
     }
 }

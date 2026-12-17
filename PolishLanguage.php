@@ -66,7 +66,7 @@ class PolishLanguage implements Language
         |\p{L}+unia(?!\p{L})
     )~xiu';
 
-    private const NON_LATIN_LETTER = '~[^\P{L}\p{Latin}]~u';
+    private const NON_LATIN_LETTER = '~[^\P{L}\p{Latin}\x{02B0}-\x{02FF}]~u';
 
     /** An initial, and McKenna, of which the library takes only Mc. */
     private const NAME_WITHOUT_GENDER = '~^(?:\p{L}(?![\p{L}\p{M}])|Ma?c\p{Lu}|\p{L}*\p{Ll}\p{Lu}\p{L}*(?![\p{L}\d_]))~u';
