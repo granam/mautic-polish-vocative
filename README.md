@@ -51,9 +51,9 @@ vocative plugins. If you choose nothing, it is the default language of your Maut
 the default language
 - if you have no plugin for the language, the name is left as it is
 
-[Czech vocative](https://github.com/granam/mautic-czech-vocative) 5.0 and older takes every `vocative` for itself, so do not
-use it together with this plugin, even though the major version is the same. Composer does not let you, but with a zip you
-have to watch it yourself.
+If you want [Czech vocative](https://github.com/granam/mautic-czech-vocative) too, use its version 5.1 or newer. Czech 5.0
+and older takes every `vocative` for itself, even though the major version is the same. Composer does not install them
+together, but with a zip you have to watch it yourself.
 
 # Install
 The plugin contains the libraries it uses, nothing else is needed.
