@@ -18,11 +18,13 @@ Insert this shortcode around *some name* into an email template in your Mautic:
 hint: use `CTRL+SHIFT+V` to insert copied text without formatting, also check the source code of your email template
 for unwanted formatting
 - diminutives are known too, `[Kasia|vocative]` = `Kasiu`, `[Stasio|vocative]` = `Stasiu`
+- a note in brackets is left out, `[Marek (VIP)|vocative]` = `Marku`, and so is one in square brackets
+- formatting stays, `[<b>Marek</b>|vocative]` = `<b>Marku</b>`, but an alias replaces the name with its formatting
 - you can use it even in the subject of your email
 - it works also if Mautic sends emails in batches, as it does with Amazon SES, SparkPost or Mailjet
 - it is made for first names. If a surname follows (not precedes), it is converted too, `[Jan Nowak|vocative]` = `Janie Nowaku`,
 `[Anna Kowalska|vocative]` = `Anno Kowalska`
-- digits after a name and a text in parentheses are removed, `[Kasia9632|vocative]` = `Kasiu`
+- digits after a name are removed, `[Kasia9632|vocative]` = `Kasiu`
 - first names in another script or with a capital letter inside, such as *Анна* or *JoAnna*, are left as they are and
 without an alias, because their gender is not known. An initial, as in *J. Kowalska*, gets no alias either
 - do not use it in the address of a link if Mautic tracks clicks, the link would lead to an address without the name
